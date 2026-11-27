@@ -15,3 +15,44 @@
 .enquiry-form input:focus,.enquiry-form select:focus,.enquiry-form textarea:focus{border-color:#ed252d}
 .footer{background:#171717}.brand-footer .brand-mark{border:0}
 @media(prefers-reduced-motion:no-preference){.service-card:hover{box-shadow:0 18px 38px #8d11181a}}
+
+/* Pyramid Settings — refined brand treatment */
+:root{--navy:#171717;--navy2:#252525;--gold:#ed252d;--cream:#fff;--muted:#646464}
+body{background:#fff;color:#171717}
+.announcement{background:#8d1118;color:#fff;letter-spacing:.1em}
+.site-header{box-shadow:0 2px 12px #1717170b}
+.brand-mark{width:46px;height:46px;object-fit:contain;border:0}
+.brand-copy strong{letter-spacing:.1em}
+.nav>a:not(.nav-cta):hover,.nav>a.active{color:#b51f27}
+.nav-cta,.button-dark{background:#171717;color:#fff}
+.nav-cta span,.button span{color:#ed252d}
+.hero{background:#171717}
+.hero-image{background-image:url('https://raw.githubusercontent.com/tarieciphertech/PYRAMID-SETTINGS-/main/assets/pyramid-structure.jpg');opacity:.42;filter:saturate(.65)}
+.hero-shade{background:linear-gradient(90deg,#171717f2 0%,#171717db 48%,#17171770 100%)}
+.eyebrow,.section-kicker,.overline{color:#a71920}
+.hero .eyebrow{color:#fff}
+.hero h1 em,h2 em{color:#ff3b42}
+.button-gold{background:#ed252d;color:#fff}
+.button-gold span{color:#fff}
+.text-link{border-color:#ed252d}
+.text-link span,.principles b,.service-top,.service-card a,.feature-panel li span{color:#b51f27}
+.principles{border-color:#e5d9d9}
+.services-section{background:#f5f3f3}
+.services-grid{background:#e8dddd;border-color:#e8dddd}
+.service-card{background:#fff}
+.service-card:hover{background:#fffafa;box-shadow:0 10px 28px #8d11180d}
+.feature-photo{background-image:url('https://raw.githubusercontent.com/tarieciphertech/PYRAMID-SETTINGS-/main/assets/pyramid-structure.jpg');background-position:center 40%}
+.feature-panel{background:#fff}
+.feature-panel ul{border-color:#eadede}
+.feature-panel li{border-color:#eadede}
+.cta-band{background:#8d1118}
+.cta-band .section-kicker{color:#fff}
+.enquiry-form{border:1px solid #eee5e5;box-shadow:0 12px 35px #17171708}
+.enquiry-form input:focus,.enquiry-form select:focus,.enquiry-form textarea:focus{border-color:#ed252d}
+.form-feedback{color:#8d1118}
+.footer{background:#171717}
+.brand-footer .brand-mark{border:0}
+.footer-top>p{font-style:normal;color:#eee}
+.back-top{color:#ff777c}
+.footer-bottom strong{color:#ff777c}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
