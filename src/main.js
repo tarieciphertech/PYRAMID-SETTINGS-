@@ -61,7 +61,7 @@ app.innerHTML = `
       </div>
     </section>
   </main>
-  <footer class="footer"><div class="wrap footer-top"><a class="brand brand-footer" href="#home"><span class="brand-mark">P<span>.</span></span><span class="brand-copy"><strong>PYRAMID</strong><small>SETTINGS (PTY) LTD</small></span></a><p>Built around what matters.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div><div class="wrap footer-bottom"><span>© <span id="year"></span> Pyramid Settings (Pty) Ltd. All rights reserved.</span><span>Website concept by <strong>Synexis Technologies</strong> · Beyond the Expected.</span></div></footer>
+  <footer class="footer"><div class="wrap footer-top"><a class="brand brand-footer" href="#home"><img class="brand-mark" src="./assets/pyramid-settings-logo.svg" alt="Pyramid Settings logo"><span class="brand-copy"><strong>PYRAMID</strong><small>SETTINGS (PTY) LTD</small></span></a><p>Built around what matters.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div><div class="wrap footer-bottom"><span>© <span id="year"></span> Pyramid Settings (Pty) Ltd. All rights reserved.</span><span>Website concept by <strong>Synexis Technologies</strong> · Beyond the Expected.</span></div></footer>
 `;
 
 document.querySelector('#year').textContent = new Date().getFullYear();
