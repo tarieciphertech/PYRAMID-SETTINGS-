@@ -29,7 +29,7 @@ app.innerHTML = `
         <p class="hero-lead">Pyramid Settings (Pty) Ltd was established in 2021. The company provides maintenance and repair services, portable buildings, plumbing installations, structural construction and deep cleaning.</p>
         <div class="hero-actions"><a class="button button-gold" href="#services">Explore our services <span>↗</span></a><a class="text-link light-link" href="#about">Discover Pyramid Settings <span>→</span></a></div>
       </div>
-      <div class="hero-caption"><span>01 / 05</span><span>Reliable spaces start with the right people.</span></div>
+      <div class="hero-caption"><span>01 / 05</span><span>Facility maintenance · structural construction · deep cleaning</span></div>
       <div class="hero-vertical">PYRAMID SETTINGS — CORPORATE ESSENTIAL</div>
     </section>
 
