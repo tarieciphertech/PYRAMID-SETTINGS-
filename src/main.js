@@ -11,7 +11,7 @@ app.innerHTML = `
   <div class="announcement"><span class="announcement-dot"></span> FACILITY MAINTENANCE · CONSTRUCTION · CLEANING</div>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Pyramid Settings home">
-      <img class="brand-mark" src="./assets/pyramid-settings-logo.svg" alt="Pyramid Settings logo">
+      <img class="brand-mark" src="./assets/pyramid-settings-logo.png" alt="Pyramid Settings logo">
       <span class="brand-copy"><strong>PYRAMID</strong><small>SETTINGS (PTY) LTD</small></span>
     </a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
@@ -61,7 +61,7 @@ app.innerHTML = `
       </div>
     </section>
   </main>
-  <footer class="footer"><div class="wrap footer-top"><a class="brand brand-footer" href="#home"><img class="brand-mark" src="./assets/pyramid-settings-logo.svg" alt="Pyramid Settings logo"><span class="brand-copy"><strong>PYRAMID</strong><small>SETTINGS (PTY) LTD</small></span></a><p>Building today. Shaping tomorrow.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div><div class="wrap footer-bottom"><span>© <span id="year"></span> Pyramid Settings (Pty) Ltd. All rights reserved.</span><span>Website concept by <strong>Synexis Technologies</strong> · Beyond the Expected.</span></div></footer>
+  <footer class="footer"><div class="wrap footer-top"><a class="brand brand-footer" href="#home"><img class="brand-mark" src="./assets/pyramid-settings-logo.png" alt="Pyramid Settings logo"><span class="brand-copy"><strong>PYRAMID</strong><small>SETTINGS (PTY) LTD</small></span></a><p>Building today. Shaping tomorrow.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div><div class="wrap footer-bottom"><span>© <span id="year"></span> Pyramid Settings (Pty) Ltd. All rights reserved.</span><span>Website concept by <strong>Synexis Technologies</strong> · Beyond the Expected.</span></div></footer>
 `;
 
 document.querySelector('#year').textContent = new Date().getFullYear();
