@@ -8,7 +8,7 @@ const services = [
 
 const app = document.querySelector('#app');
 app.innerHTML = `
-  <div class="announcement"><span class="announcement-dot"></span> Practical solutions. Professional delivery.</div>
+  <div class="announcement"><span class="announcement-dot"></span> FACILITY MAINTENANCE · CONSTRUCTION · CLEANING</div>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Pyramid Settings home">
       <img class="brand-mark" src="./assets/pyramid-settings-logo.svg" alt="Pyramid Settings logo">
@@ -25,8 +25,8 @@ app.innerHTML = `
       <div class="hero-image"></div><div class="hero-shade"></div>
       <div class="hero-content wrap">
         <div class="eyebrow light"><span></span> BUILDING TODAY. SHAPING TOMORROW.</div>
-        <h1>Built around<br><em>what matters.</em></h1>
-        <p class="hero-lead">Founded in 2021, Pyramid Settings (Pty) Ltd delivers maintenance, construction, portable structures, plumbing and deep cleaning services with a focus on quality, efficiency and safety.</p>
+        <h1>Building today.<br><em>Shaping tomorrow.</em></h1>
+        <p class="hero-lead">Pyramid Settings (Pty) Ltd was established in 2021. The company provides maintenance and repair services, portable buildings, plumbing installations, structural construction and deep cleaning.</p>
         <div class="hero-actions"><a class="button button-gold" href="#services">Explore our services <span>↗</span></a><a class="text-link light-link" href="#about">Discover Pyramid Settings <span>→</span></a></div>
       </div>
       <div class="hero-caption"><span>01 / 05</span><span>Reliable spaces start with the right people.</span></div>
@@ -36,32 +36,32 @@ app.innerHTML = `
     <section class="intro section wrap" id="about">
       <div class="section-kicker">01 / WHO WE ARE</div>
       <div class="intro-grid">
-        <div><p class="overline">A dependable partner for your environment</p><h2>We help keep your<br><em>operations moving.</em></h2></div>
-        <div class="intro-copy"><p class="large-copy">Founded in 2021, Pyramid Settings (Pty) Ltd is a dynamic service provider specialising in comprehensive maintenance and building services.</p><p>Our capabilities include residential building construction, portable buildings and structures, plumbing fixtures and installations, industrial maintenance and deep cleaning.</p><a class="text-link" href="#contact">Start a conversation <span>→</span></a></div>
+        <div><p class="overline">Maintenance, construction and site services</p><h2>Practical services for<br><em>buildings and sites.</em></h2></div>
+        <div class="intro-copy"><p class="large-copy">Established in 2021, Pyramid Settings (Pty) Ltd provides services for residential, commercial and industrial environments.</p><p>The company profile covers facility maintenance and repairs, portable buildings and structures, plumbing fixtures and installations, structural construction and deep cleaning.</p><a class="text-link" href="#contact">Start a conversation <span>→</span></a></div>
       </div>
-      <div class="principles"><div><b>01</b><span>Practical<br>solutions</span></div><div><b>02</b><span>Professional<br>approach</span></div><div><b>03</b><span>Attention<br>to detail</span></div><div class="principles-note">The right support<br>for the spaces<br>that matter.</div></div>
+      <div class="principles"><div><b>01</b><span>Quality<br>craftsmanship</span></div><div><b>02</b><span>Customised<br>solutions</span></div><div><b>03</b><span>Efficiency<br>& safety</span></div><div class="principles-note">Pyramid Settings<br>(Pty) Ltd<br>Established 2021</div></div>
     </section>
 
     <section class="services-section section" id="services">
       <div class="wrap">
-        <div class="section-heading"><div><div class="section-kicker">02 / WHAT WE DO</div><p class="overline">One partner. Multiple capabilities.</p><h2>Services that keep<br><em>things working.</em></h2></div><p class="heading-note">A focused range of property and infrastructure services to help clients maintain, improve and care for their environments.</p></div>
+        <div class="section-heading"><div><div class="section-kicker">02 / WHAT WE DO</div><p class="overline">Company services</p><h2>Services that keep<br><em>things working.</em></h2></div><p class="heading-note">Services described in the company profile, from repairs and construction to cleaning.</p></div>
         <div class="services-grid">${services.map(s => `<article class="service-card"><div class="service-top"><span>${s.number}</span><span class="service-icon">${s.icon}</span></div><h3>${s.title}</h3><p>${s.text}</p><a href="#contact" aria-label="Enquire about ${s.title}">Enquire about this service <span>↗</span></a></article>`).join('')}</div>
       </div>
     </section>
 
     <section class="feature section" id="approach">
-      <div class="feature-photo"></div><div class="feature-panel"><div class="section-kicker">03 / OUR APPROACH</div><p class="overline">Good work begins with understanding</p><h2>Considered work.<br><em>Lasting value.</em></h2><p>Every site and every requirement is different. We believe good service starts by understanding the brief, communicating clearly and focusing on the work that needs to be done.</p><ul><li><span>01</span> Understand the requirement</li><li><span>02</span> Plan the right response</li><li><span>03</span> Deliver with care</li></ul><a class="button button-dark" href="#contact">Discuss your requirements <span>↗</span></a></div>
+      <div class="feature-photo"></div><div class="feature-panel"><div class="section-kicker">03 / OUR APPROACH</div><p class="overline">Health, safety and quality</p><h2>Quality work.<br><em>Safe delivery.</em></h2><p>The company profile identifies quality workmanship, customised solutions, efficiency and safety as key reasons clients should choose Pyramid Settings.</p><ul><li><span>01</span> Follow applicable safety standards</li><li><span>02</span> Assess project risks</li><li><span>03</span> Use appropriate PPE and equipment</li></ul><a class="button button-dark" href="#contact">Discuss your requirements <span>↗</span></a></div>
     </section>
 
-    <section class="cta-band"><div class="wrap cta-inner"><div><div class="section-kicker light">LET'S GET TO WORK</div><h2>Have a project<br>in mind?</h2></div><div class="cta-right"><p>Tell us what you need. Let's start with a conversation about the right solution for your property or project.</p><a class="button button-gold" href="#contact">Make an enquiry <span>↗</span></a></div></div></section>
+    <section class="cta-band"><div class="wrap cta-inner"><div><div class="section-kicker light">LET'S GET TO WORK</div><h2>Have a project<br>in mind?</h2></div><div class="cta-right"><p>Use the enquiry form to outline the work you need. Contact details and enquiry routing can be added when confirmed by the company.</p><a class="button button-gold" href="#contact">Make an enquiry <span>↗</span></a></div></div></section>
 
     <section class="contact section wrap" id="contact">
-      <div class="section-kicker">04 / GET IN TOUCH</div><div class="contact-grid"><div><p class="overline">Your next step starts here</p><h2>Let's talk<br><em>about your project.</em></h2><p class="contact-intro">Share a little about the service you need and the team can follow up once the official contact channel is connected.</p><div class="contact-detail"><span>COMPANY</span><strong>Pyramid Settings (Pty) Ltd</strong></div><div class="contact-detail"><span>PHONE</span><strong><a href="tel:+27844143651">+27 84 414 3651</a></strong></div><div class="contact-detail"><span>EMAIL</span><strong><a href="mailto:pyramidssettingz@gmail.com">pyramidssettingz@gmail.com</a></strong></div><div class="contact-detail"><span>ADDRESS</span><strong>1 Anette Avenue, Mooinooi</strong></div></div>
-        <form class="enquiry-form"><label>Your name<input name="name" required placeholder="How should we address you?"></label><label>Email address<input name="email" type="email" required placeholder="you@company.com"></label><label>Service of interest<select name="service" required><option value="">Select a service</option>${services.map(s=>`<option>${s.title}</option>`).join('')}<option>General enquiry</option></select></label><label>Tell us about your requirements<textarea name="message" rows="4" required placeholder="A short description of your project..."></textarea></label><button class="button button-dark" type="submit">Prepare enquiry <span>↗</span></button><p class="form-note">Demonstration form — submissions are not transmitted. This is a demonstration form; connect it to pyramidssettingz@gmail.com before accepting live enquiries.</p><p class="form-feedback" role="status" aria-live="polite"></p></form>
+      <div class="section-kicker">04 / GET IN TOUCH</div><div class="contact-grid"><div><p class="overline">Your next step starts here</p><h2>Let's talk<br><em>about your project.</em></h2><p class="contact-intro">Share the service you are enquiring about and a short description of the work. This demonstration form does not send messages.</p><div class="contact-detail"><span>COMPANY</span><strong>Pyramid Settings (Pty) Ltd</strong></div><div class="contact-detail"><span>CONTACT DETAILS</span><strong>To be confirmed by Pyramid Settings</strong></div></div>
+        <form class="enquiry-form"><label>Your name<input name="name" required placeholder="How should we address you?"></label><label>Email address<input name="email" type="email" required placeholder="you@company.com"></label><label>Service of interest<select name="service" required><option value="">Select a service</option>${services.map(s=>`<option>${s.title}</option>`).join('')}<option>General enquiry</option></select></label><label>Tell us about your requirements<textarea name="message" rows="4" required placeholder="A short description of your project..."></textarea></label><button class="button button-dark" type="submit">Prepare enquiry <span>↗</span></button><p class="form-note">Demonstration only — this form does not send or store enquiries.</p><p class="form-feedback" role="status" aria-live="polite"></p></form>
       </div>
     </section>
   </main>
-  <footer class="footer"><div class="wrap footer-top"><a class="brand brand-footer" href="#home"><img class="brand-mark" src="./assets/pyramid-settings-logo.svg" alt="Pyramid Settings logo"><span class="brand-copy"><strong>PYRAMID</strong><small>SETTINGS (PTY) LTD</small></span></a><p>Built around what matters.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div><div class="wrap footer-bottom"><span>© <span id="year"></span> Pyramid Settings (Pty) Ltd. All rights reserved.</span><span>Website concept by <strong>Synexis Technologies</strong> · Beyond the Expected.</span></div></footer>
+  <footer class="footer"><div class="wrap footer-top"><a class="brand brand-footer" href="#home"><img class="brand-mark" src="./assets/pyramid-settings-logo.svg" alt="Pyramid Settings logo"><span class="brand-copy"><strong>PYRAMID</strong><small>SETTINGS (PTY) LTD</small></span></a><p>Building today. Shaping tomorrow.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div><div class="wrap footer-bottom"><span>© <span id="year"></span> Pyramid Settings (Pty) Ltd. All rights reserved.</span><span>Website concept by <strong>Synexis Technologies</strong> · Beyond the Expected.</span></div></footer>
 `;
 
 document.querySelector('#year').textContent = new Date().getFullYear();
